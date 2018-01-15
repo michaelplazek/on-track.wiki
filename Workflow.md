@@ -6,7 +6,7 @@ Code reviews required on any new/modified MAJOR FEATURES. This includes any feat
 
 ## PR Lifecycle: 
 
-FEATURE | ISSUE/BUG -> IN-PROGRESS -> REVIEW -> TESTING | DONE
+FEATURE | ISSUE/BUG --> IN-PROGRESS --> REVIEW --> TESTING | DONE
 
 1. Create card under 'Feature' and add description of feature
 2. Before beginning work on a feature, move it to 'In-Progress' and add your name (ie. 'Assigned to Michael Plazek')
