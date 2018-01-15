@@ -1,10 +1,10 @@
-##Ticketing:
+## Ticketing:
 Trello will be used to keep track of workflow. A board will be designated for each module, as well as a main project board. Each member will be responsible for maintaining his or her individual workflow on their perspective board. Blocking features and features requiring reviews are to be posted on the project board.
 
-##Pull Requests:
+## Pull Requests:
 Code reviews required on any new/modified MAJOR FEATURES. This includes any features that affect other modules or the user. Comments are required on any PR that does not need a review, explaining why a review was not needed.
 
-##PR Lifecycle: 
+## PR Lifecycle: 
 1. Create card under 'Feature' and add description of feature
 2. Before beginning work on a feature, move it to 'In-Progress' and add your name (ie. 'Assigned to <name>')
 3. After pushing the finished feature, move card to 'Review' and mark the pull request number
