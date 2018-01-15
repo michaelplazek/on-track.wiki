@@ -5,6 +5,9 @@ Trello will be used to keep track of workflow. A board will be designated for ea
 Code reviews required on any new/modified MAJOR FEATURES. This includes any features that affect other modules or the user. Comments are required on any PR that does not need a review, explaining why a review was not needed.
 
 ## PR Lifecycle: 
+
+FEATURE | ISSUE/BUG -> IN-PROGRESS -> REVIEW -> TESTING | DONE
+
 1. Create card under 'Feature' and add description of feature
 2. Before beginning work on a feature, move it to 'In-Progress' and add your name (ie. 'Assigned to Michael Plazek')
 3. After pushing the finished feature, move card to 'Review' and mark the pull request number
