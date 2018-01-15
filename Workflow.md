@@ -6,10 +6,10 @@ Code reviews required on any new/modified MAJOR FEATURES. This includes any feat
 
 ## PR Lifecycle: 
 1. Create card under 'Feature' and add description of feature
-2. Before beginning work on a feature, move it to 'In-Progress' and add your name (ie. 'Assigned to <name>')
+2. Before beginning work on a feature, move it to 'In-Progress' and add your name (ie. 'Assigned to Michael Plazek')
 3. After pushing the finished feature, move card to 'Review' and mark the pull request number
 4. After PR is reviewed, move to 'Testing' if feature has less than 75% code coverage. Otherwise, move to 'Done'
-5. After finishing testing, mark your name (ie. 'Tested by <name>') and move to 'Done'
+5. After finishing testing, mark your name (ie. 'Tested by Michael Plazek') and move to 'Done'
 
 NOTE: Issues/Bugs follow the same lifecycle as features.
 
