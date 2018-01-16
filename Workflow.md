@@ -10,15 +10,15 @@ For each Pull Request include:
 - any testing information
 - OPTIONAL: additional screenshots/information
 
-## PR Lifecycle: 
+## PR Lifecycle: see Trello for more details
 
 FEATURE | ISSUE/BUG --> IN-PROGRESS --> REVIEW --> TESTING | DONE
 
-1. Create card under 'Feature' and add description of feature
-2. Before beginning work on a feature, move it to 'In-Progress' and add your name (ie. 'Assigned to Michael Plazek')
+1. Create card under 'Feature'
+2. Before beginning work on a feature, move it to 'In-Progress'
 3. After pushing the finished feature, move card to 'Review' and mark the pull request number
 4. After PR is reviewed, move to 'Testing' if feature has less than 50% code coverage. Otherwise, move to 'Done'
-5. After finishing testing, mark your name (ie. 'Completed by Michael Plazek') and move to 'Done'
+5. After finishing testing, move to 'Done'
 
 NOTE: Issues/Bugs follow the same lifecycle as features.
 
