@@ -1,5 +1,5 @@
 ## Ticketing:
-Trello will be used to keep track of workflow. A board will be designated for each module, in addition to a main project board. Each member will be responsible for maintaining his or her individual workflow on their perspective board. Blocking features and features requiring reviews are to be posted on the main project board.
+[Trello](https://trello.com/b/Vb2C6VRt/project) will be used to keep track of workflow. A board will be designated for each module, in addition to a main project board. Each member will be responsible for maintaining his or her individual workflow on their perspective board. Blocking features and features requiring reviews are to be posted on the main project board.
 
 ## Pull Requests:
 Code reviews required on any new/modified MAJOR FEATURES. This includes any features that affect other modules or the user. Comments are required on any PR that does not need a review, explaining why a review was not needed.
