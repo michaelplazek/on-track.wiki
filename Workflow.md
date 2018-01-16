@@ -2,11 +2,11 @@
 Trello will be used to keep track of workflow. A board will be designated for each module, in addition to a [main project board](https://trello.com/b/Vb2C6VRt/project). Each member will be responsible for maintaining his or her individual workflow on his or her perspective board. Blocking features and features requiring reviews are to be posted on the main project board.
 
 ## Pull Requests:
-Code reviews required on any new/modified MAJOR FEATURES. This includes any features that affect other modules (integration) or the user. Comments are required on any PR that does not need a review, explaining why a review was not needed.
+Code reviews required on any MAJOR FEATURES. This includes any features that affect other modules (integration) or the user. Comments are required on any PR that does not need a review, explaining why a review was not needed.
 
 For each Pull Request include:
 - a brief description of the pull request
-- any changes made to the code
+- any breaking changes made to the code
 - any testing information
 - OPTIONAL: additional screenshots/information
 
