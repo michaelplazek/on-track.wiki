@@ -10,6 +10,8 @@ For each Pull Request include:
 - any testing information
 - OPTIONAL: additional screenshots/information
 
+### NOTE: NEVER PUSH DIRECTLY TO MASTER
+
 ## PR Lifecycle: see [project board](https://trello.com/b/Vb2C6VRt/project) for more details
 
 FEATURE | ISSUE/BUG --> IN-PROGRESS --> REVIEW --> TESTING | DONE
