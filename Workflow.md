@@ -4,13 +4,13 @@ Trello will be used to keep track of workflow. A board will be designated for ea
 ## Pull Requests:
 Code reviews required on any MAJOR FEATURES. This includes any features that affect other modules (integration) or the user. Comments are required on any PR that does not need a review, explaining why a review was not needed.
 
+#### NOTE: NEVER PUSH DIRECTLY TO MASTER
+
 For each Pull Request include:
 - a brief description of the pull request
 - any breaking changes made to the code
 - any testing information
 - OPTIONAL: additional screenshots/information
-
-### NOTE: NEVER PUSH DIRECTLY TO MASTER
 
 ## PR Lifecycle: see [project board](https://trello.com/b/Vb2C6VRt/project) for more details
 
