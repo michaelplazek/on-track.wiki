@@ -8,7 +8,7 @@ This page contains solutions to issues related to compatibility.
 4. Set Continuation indent to 4
 5. Go back to Code Style and uncheck 'Detect and use existing file indents for editing'
 
-### "The module I pulled from Github is showing up in my file structure, but recognized by my project"
+### "The module I pulled from Github is showing up in my file structure, but is not recognized by my project"
 1. You need to go to File -> Project Structure 
 2. From here you click on the little + button in the top left hand corner of the page to add the new module to your project structure
 
