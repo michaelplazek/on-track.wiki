@@ -32,6 +32,4 @@ git pull origin <branch_of_pull_request>
 git checkout master
 git branch -D <local_branch_name>
 ```
-8. Add comment to feature card in Trello
-"Reviewed by <your name>"
-1/31/18
+8. Add comment to feature card in Review list in Trello
