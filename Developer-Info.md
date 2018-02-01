@@ -12,8 +12,7 @@ This page contains solutions to issues related to compatibility.
 2. From here you click on the little + button in the top left hand corner of the page to add the new module to your project structure
 
 ### Steps for reviewing a pull request
-1. Check the changes to the code on Github
-- Are the variable/function names clear and written in camel case?
+1. Check the changes to the code on Github - are the variable/function names clear and written in camel case?
 2. Checkout to the master branch on your local machine
 ```
 git checkout master
@@ -34,5 +33,5 @@ git checkout master
 git branch -D <local_branch_name>
 ```
 8. Add comment to feature card in Trello
-- "Reviewed by <your name>"
-- 1/31/18
+"Reviewed by <your name>"
+1/31/18
